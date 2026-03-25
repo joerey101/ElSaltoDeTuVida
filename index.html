@@ -4,11 +4,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fundación Consciencia Humana | Experiencias Transformadoras</title>
+    <title>El Salto de tu Vida | Fundación Consciencia Humana</title>
     <meta name="description"
-        content="Experiencias transformadoras para personas y equipos. Retiros, programas B2B y charlas abiertas para reconectarte con tu propósito y bienestar integral.">
+        content="Proceso presencial en Palermo para pasar de la claridad a la acción. 3 módulos, 15 encuentros, comunidad y transformación real.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://elsaltodetuvida.com/">
+    <meta property="og:title" content="El Salto de tu Vida | Fundación Consciencia Humana">
+    <meta property="og:description" content="Pasá de la claridad a la acción con nuestro programa presencial en Palermo.">
+    <meta property="og:image" content="img/elsalto-hero.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://elsaltodetuvida.com/">
+    <meta property="twitter:title" content="El Salto de tu Vida | Fundación Consciencia Humana">
+    <meta property="twitter:description" content="Pasá de la claridad a la acción con nuestro programa presencial en Palermo.">
+    <meta property="twitter:image" content="img/elsalto-hero.png">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap"
@@ -1477,22 +1495,27 @@
                     <p class="section-subtitle">Tres etapas progresivas. Cinco encuentros por módulo. Un camino claro,
                         sin improvisación.</p>
                 </div>
-                <div class="triada-grid stagger" style="margin-top: 3rem;">
-                    <div class="pill-card reveal" style="--i:0; border-color: var(--violeta-deep);">
-                        <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">🌑 Módulo I — Despertar</h3>
-                        <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>claridad interna</strong>.
-                        </p>
+                
+                <div class="platform-grid" style="margin-top: 4rem; align-items: stretch;">
+                    <div class="platform-img reveal" style="max-height: 400px;">
+                        <img src="img/transformacion-img.png" alt="Camino de transformación" loading="lazy" style="height:100%; object-position: center 20%;">
                     </div>
-                    <div class="pill-card reveal" style="--i:1; border-color: var(--rosa);">
-                        <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">⚡ Módulo II — Protagonista</h3>
-                        <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>acción sostenida</strong>.
-                        </p>
-                    </div>
-                    <div class="pill-card reveal" style="--i:2; border-color: var(--amarillo);">
-                        <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">🌅 Módulo III — Expansión</h3>
-                        <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>impacto real</strong>.</p>
+                    <div class="triada-grid stagger" style="grid-template-columns: 1fr; gap: 1.5rem;">
+                        <div class="pill-card reveal" style="--i:0; border-color: var(--violeta-deep);">
+                            <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">🌑 Módulo I — Despertar</h3>
+                            <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>claridad interna</strong>.</p>
+                        </div>
+                        <div class="pill-card reveal" style="--i:1; border-color: var(--rosa);">
+                            <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">⚡ Módulo II — Protagonista</h3>
+                            <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>acción sostenida</strong>.</p>
+                        </div>
+                        <div class="pill-card reveal" style="--i:2; border-color: var(--amarillo);">
+                            <h3 style="font-size:1.1rem; margin-bottom:0.5rem;">🌅 Módulo III — Expansión</h3>
+                            <p style="font-size:0.9rem;">(5 encuentros) &rarr; enfoque en <strong>impacto real</strong>.</p>
+                        </div>
                     </div>
                 </div>
+
             </div>
         </div>
 
@@ -1740,7 +1763,7 @@
                         </p>
                     </div>
                     <div class="platform-img reveal">
-                        <img src="img/platform-connection.png" alt="Acompañamiento individual">
+                        <img src="img/platform-connection.png" alt="Acompañamiento individual" loading="lazy">
                     </div>
                 </div>
             </div>
@@ -1873,7 +1896,52 @@
     <!-- ═══════════════════════════════════════
          SCRIPTS
          ═══════════════════════════════════════ -->
+    <!-- ═══════════════════════════════════════
+         DIAGNOSTIC WIDGET (ONTOLOGICAL COACHING)
+         ═══════════════════════════════════════ -->
+    <button class="widget-fab" onclick="toggleWidget()" aria-label="Iniciar diagnóstico">
+        <i class="ph-bold ph-sketch-logo"></i>
+    </button>
+
+    <div class="widget-panel" id="diagnostic-panel">
+        <button class="mobile-close" onclick="toggleWidget()" style="color:var(--texto); top:1.5rem; right:1.5rem;">
+            <i class="ph-bold ph-x"></i>
+        </button>
+
+        <div id="diagnostic-content">
+            <h3 style="font-family:'Poppins'; margin-bottom:1rem; color:var(--violeta-deep);">Autodiagnóstico de Consciencia</h3>
+            <p style="font-size:0.9rem; color:var(--texto-light); margin-bottom:2rem;">Respondé estas 15 preguntas para identificar tu estado actual en las 5 dimensiones del Ser.</p>
+            
+            <div id="question-container">
+                <!-- Questions injected by JS -->
+            </div>
+
+            <div style="margin-top:2.5rem;">
+                <div style="height:6px; background:#eee; border-radius:10px; overflow:hidden; margin-bottom:1rem;">
+                    <div id="progress-bar" style="height:100%; background:var(--violeta-mid); width:0%; transition:0.3s;"></div>
+                </div>
+                <div style="display:flex; justify-content:space-between; align-items:center;">
+                    <span id="progress-text" style="font-size:0.8rem; color:var(--texto-muted);">Pregunta 1 de 15</span>
+                    <div style="display:flex; gap:0.5rem;">
+                        <button id="prev-btn" onclick="prevQuestion()" style="padding:0.6rem 1rem; border:1px solid #ddd; border-radius:8px; background:white; display:none; cursor:pointer;">Atrás</button>
+                        <button id="next-btn" onclick="nextQuestion()" style="padding:0.6rem 1rem; background:var(--violeta-mid); color:white; border:none; border-radius:8px; cursor:pointer;">Siguiente</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="diagnostic-result" style="display:none; text-align:center; padding-top:2rem;">
+            <div id="result-icon" style="font-size:4rem; margin-bottom:1rem;"></div>
+            <h3 id="result-title" style="font-family:'Poppins'; margin-bottom:1rem; color:var(--violeta-deep);"></h3>
+            <p id="result-desc" style="font-size:1rem; color:var(--texto-light); line-height:1.6; margin-bottom:2.5rem;"></p>
+            
+            <button onclick="resetDiagnostic()" style="padding:1rem 2rem; border:2px solid var(--violeta-soft); color:var(--violeta-soft); background:transparent; border-radius:50px; cursor:pointer; font-weight:700; width:100%; margin-bottom:1rem;">Repetir diagnóstico</button>
+            <a href="https://wa.me/5491100000000" class="btn-rosa" style="display:inline-block; width:100%;">Quiero una devolución personalizada</a>
+        </div>
+    </div>
+
     <script>
+
         // ─── Navbar scroll effect ───
         const navbar = document.getElementById('navbar');
         window.addEventListener('scroll', () => {
